@@ -4,7 +4,7 @@
 [Ontwerpen 🎨](https://github.com/luukbrauckmann/sprint-10-leertaak/wiki/2.-%E2%9C%8F%EF%B8%8F-Ontwerp) - 
 [bouwen 🏗️](https://github.com/luukbrauckmann/sprint-10-leertaak/wiki/3.-%F0%9F%8F%97%EF%B8%8F-Bouw) - 
 [Integreren 🖊️](https://github.com/luukbrauckmann/sprint-10-leertaak/wiki/4.-%F0%9F%8C%8D-Integratie) - 
-[Testen🧪](https://github.com/luukbrauckmann/sprint-10-leertaak/wiki/5-Testen%F0%9F%A7%AA)
+[Testen🧪](https://github.com/luukbrauckmann/sprint-10-leertaak/wiki/5.-%F0%9F%A7%AA-Test)
 
 ![vervoerregio-amsterdam-logo-voor-github](https://user-images.githubusercontent.com/112861160/223137738-4dc82176-615d-4df3-89d7-f246fcd74a9d.svg)
 
