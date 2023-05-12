@@ -13,9 +13,9 @@ als je iets maakt dat andere niet weten maak een duidelijke notitie in de wiki z
 duidelijker afspraken maken hoe we in code werken (we hebben verschillende werk wijze). 
 
 **tops**<br>
-full
+Dingen die we van elkaar leren
 
-full
+de manier hoe we elkaars code interpreten in de main branche
 
 **3. Bespreek met elkaar de tips en tops.**
 
@@ -27,10 +27,12 @@ uitstelen tot de team complete is
 url: https://sprint-10.fdnd.luukbrauckmann.nl/ <br>
 living-tyleguide: https://sprint-10.fdnd.luukbrauckmann.nl/styleguide/introductie
 
-**2. Welke performance technieken hebben jullie toegepast? Zijn jullie tevreden met het resultaat? **
+**2. Welke performance technieken hebben jullie toegepast? Zijn jullie tevreden met het resultaat?**
 
-we hebben gebruik gemaakt van `@font-face`. Door dit te gebruiken laden we teksten sneller in op onze website
-```js
-```
+we hebben gebruik gemaakt van `@font-face`. Door dit te gebruiken laden we teksten sneller in op onze website. Toen ik mijn audit maakte zag ik deze hint, het leek mij leuk om deze ook te gebruiken in deze website.
+
+We laden een image in een geven deze meerdere `source` zodat lichte images worden geladen op een kleinere scherm (telefoon & teblet).
 
 **3. Hoe heeft de planning uitgepakt? Hebben jullie realistische doelen gesteld? Werk het project board en maak een wishlist/nice-to-haves.**
+
+Ik denk dat we inderdaat realistiche doelen hebben gemaakt.
