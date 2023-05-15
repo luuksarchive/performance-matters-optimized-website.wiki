@@ -20,3 +20,9 @@ Tips
 - Meer comments & uitleg bij code
 - Sneller tot ontwerp komen
 - 
+
+Tops
+- Top dat we ondanks het resultaat toch naar de review waren gegaan.
+
+3.
+
